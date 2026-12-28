@@ -1,0 +1,38 @@
+# Checklist bàn giao báo cáo
+
+Chạy trên chính file xuất sẽ gửi (PDF/PPTX/model), không chỉ file nguồn hay log build.
+Không bàn giao khi còn dòng áp dụng được mà trống hoặc chưa đạt.
+
+## Nội dung
+
+- [ ] Đúng phiên bản kế thừa, bản cũ giữ nguyên để đối chiếu.
+- [ ] Kết luận trước; quan điểm, giá trị, dư địa, điều kiện giữ quan điểm rõ ở trang đầu.
+- [ ] Phân biệt dữ liệu thực tế / giả định / dự báo trong chữ và hình.
+- [ ] Năm chưa kết thúc là năm dự phóng ở model, biểu đồ và văn bản.
+- [ ] Mỗi số liệu/ý một trang chủ; không trùng lặp ý/số liệu giữa các trang.
+- [ ] Bullet tối đa 4/trang thân bài, một ý chính, không lặp số trong biểu đồ,
+      không lặp ý sau dấu chấm phẩy, hành văn mượt.
+- [ ] Thuật ngữ chuẩn, giải thích khi xuất hiện lần đầu, không viết tắt cấm.
+- [ ] Không nguồn công ty chứng khoán khác trên slide; nguồn/kỳ ở footer.
+- [ ] Giả định đã chốt còn áp đủ; mâu thuẫn giả định đã đệ trình duyệt.
+- [ ] Bậc bằng chứng hợp đồng dự án nêu đúng mức đã có và điều khoản còn thiếu.
+- [ ] Xác suất dự án áp đối xứng; CAPEX năm cuối kiểm tra trước giá trị cuối kỳ.
+- [ ] Trạng thái phát hành đúng cổng bằng chứng; không tự nhận khuyến nghị/giá mục tiêu chính thức.
+
+## Thiết kế và biểu đồ
+
+- [ ] Một trang một thông điệp; chữ trên, hai biểu đồ cân đối dưới (trừ trang chuyên biệt).
+- [ ] Nền trắng, không đổ bóng/viền/lưới/họa tiết thừa; bullet đen đơn.
+- [ ] Header/footer đúng chuẩn, tiêu đề và logo căn giữa dọc, số trang khớp mục lục.
+- [ ] Biểu đồ: tiêu đề câu ý nghĩa 8–14 từ, trục gốc 0, nhãn trực tiếp, nhãn đơn vị đúng vị trí,
+      không trộn đơn vị/mẫu số/kỳ, thực tế/dự phóng phân biệt rõ.
+- [ ] Không đè khung, chồng chữ, khoảng trắng lớn, hàng dữ liệu lệch, mất đường phân cách footer.
+- [ ] Phóng to nhãn trục cuối kỳ ở kích thước thật trong PDF và PowerPoint.
+- [ ] Contact sheet toàn bộ đã kiểm tra nhịp thị giác.
+
+## Model và đồng bộ
+
+- [ ] Model tính lại không lỗi công thức; sheet kiểm toán/checks đạt.
+- [ ] Số liệu báo cáo/slide/tóm tắt khớp model và khớp nhau.
+- [ ] Nhật ký thay đổi so với bản trước, ghi chú kiểm toán, điểm chưa xác nhận nêu rõ.
+- [ ] Bộ bàn giao đầy đủ: PDF/DOCX, PPTX/slide PDF, tóm tắt, model, contact sheet, zip.

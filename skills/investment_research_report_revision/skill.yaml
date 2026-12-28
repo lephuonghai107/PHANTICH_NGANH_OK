@@ -1,0 +1,8 @@
+name: "investment_research_report_revision"
+title: "Investment Research Report Revision"
+description: "Revise a Vietnamese equity or sector research report, slide deck, valuation model, or standalone diagram through a source-based audit for duplication, evidence gates, chart clarity, wording and layout before delivering a new version."
+category: "Finance"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
