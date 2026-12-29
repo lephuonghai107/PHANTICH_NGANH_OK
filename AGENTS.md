@@ -64,3 +64,7 @@ code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nh
   ghi rõ giới hạn trong bàn giao.
 - Sửa cơ chế crawl/trích xuất/học giọng thì sửa ở repo intelligence, không
   sửa bản clone trong `.cache/` của repo này.
+
+## Orchestra company 5 agents
+
+Khi chủ sở hữu yêu cầu chia orchestra company thành 5 agents tự phản biện và bàn giao các phương án để chốt, dùng nguyên văn prompt và cách vận hành trong `templates/prompt-orchestra-5-agents.md`: 5 vai phản biện, phản biện chéo qua coordinator, bàn giao các phương án hoàn chỉnh và thuyết phục, không note lý do, không thuyết minh, không giải trình, không ghi chú gì hết.
