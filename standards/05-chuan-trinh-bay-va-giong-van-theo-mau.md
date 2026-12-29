@@ -126,3 +126,38 @@ vọng bán lẻ Việt Nam 2027:
   phải, không lặp logo ở chân trang.
 - Bìa và trang ngăn chương nền xanh đậm dùng logo trắng; header trang nền
   trắng dùng logo đen/xanh đậm, nền trong suốt, hài hòa background.
+
+## 8. Trang khuyến cáo sử dụng mẫu (bắt buộc)
+
+Trang cuối mọi báo cáo ngành dùng đúng mẫu khuyến cáo sử dụng ASEANSC, dựng
+lại theo bố cục mẫu, không thay bằng trang giới hạn dữ liệu tự soạn:
+
+- Nửa trên nền trắng, logo ASEAN SECURITIES đen cỡ to góc trên phải, đúng tỷ
+  lệ gốc, nền trong suốt.
+- "THÔNG TIN LIÊN HỆ" đen đậm; "Công ty Cổ phần chứng khoán ASEAN" xanh đậm
+  đậm; địa chỉ "Tầng 4,5,6,7 số 3 Đặng Thái Thân, Cửa Nam, Hà Nội";
+  "Website: www.aseansc.com.vn | Hotline: 1900 638 088";
+  "Email: research@aseansc.com.vn".
+- Nửa dưới là khối xanh đậm #014012 cắt chéo dốc lên phía phải. Trong khối:
+  "KHUYẾN CÁO SỬ DỤNG" trắng đậm, đoạn khuyến cáo trắng căn justify nguyên
+  văn: "Bản báo cáo này bao gồm các nhận định chủ quan và dựa trên nguồn
+  thông tin tin cậy và cơ sở phân tích chi tiết, cẩn trọng. ASEANSC không đảm
+  bảo sự chính xác và đầy đủ của các nguồn thông tin này đồng thời bản báo
+  cáo này được chuẩn bị cho mục đích duy nhất là cung cấp thông tin và không
+  nhằm đưa ra bất kỳ đề nghị hay hướng dẫn ra quyết định cụ thể nào. Người sử
+  dụng báo cáo nên xem báo cáo này như một nguồn tham khảo khi đưa ra quyết
+  định và phải chịu toàn bộ trách nhiệm đối với quyết định của chính mình.
+  Các quan điểm và ước tính trong đánh giá của chúng tôi có giá trị đến ngày
+  ra báo cáo và có thể thay đổi mà không cần báo cáo trước. Bản báo cáo này
+  được giữ bản quyền ASEANSC. Mọi sự sao chép, chuyển giao hoặc sửa đổi trong
+  bất kỳ trường hợp nào mà không có sự đồng ý của ASEANSC đều trái luật."
+- Góc dưới phải trong khối xanh: "ĐIỀU KHOẢN SỬ DỤNG" trắng đậm.
+- Trang khuyến cáo không đánh số trang, không header breadcrumb/vạch vàng,
+  không icon, không thông tin chuyên viên phân tích/nguồn/phương pháp.
+
+## 9. Ảnh nền blur dần ở phần text (bắt buộc)
+
+Ảnh nền trang bìa và các trang nối chương: phần ảnh phía sau vùng text blur
+dần theo gradient mượt, phủ xanh đậm tan dần, chuyển tiếp hài hòa với nền
+xanh đậm và sang phần ảnh sắc nét phía phải. Không viền cứng giữa ảnh và
+nền, không vệt dọc ở mép vùng blur, text trên nền blur đọc rõ tương phản.

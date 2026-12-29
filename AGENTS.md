@@ -74,3 +74,7 @@ Phần phân tích bắt buộc trình bày thành đoạn văn phân tích chuy
 Mọi báo cáo bắt buộc dùng logo ASEANSC chính thức trong `assets/`, hài hòa với nền: bản trắng trên nền xanh đậm, bản đen/xanh đậm trên nền trắng, nền trong suốt, theo mục 6 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`.
 
 Header mọi slide bắt buộc theo chuẩn mẫu mục 7 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: logo và title chính phía trên vạch vàng, breadcrumb nhỏ in hoa xanh đậm bên trái, logo ASEAN SECURITIES nhỏ bên phải cùng hàng, tiêu đề kết luận lớn và phụ đề phía trên vạch vàng ngăn cách với phần phân tích, chân trang nguồn trái và số trang x/tổng phải.
+
+Trang cuối mọi báo cáo bắt buộc dùng mẫu khuyến cáo sử dụng ASEANSC theo mục 8 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: thông tin liên hệ trên nền trắng, logo đen góc trên phải, khối xanh đậm cắt chéo, đoạn khuyến cáo nguyên văn căn justify, "ĐIỀU KHOẢN SỬ DỤNG" góc dưới phải, không số trang.
+
+Ảnh nền bìa và trang nối chương bắt buộc blur dần ở phần text theo mục 9 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: gradient mượt hài hòa tổng thể, không viền cứng, text đọc rõ.
