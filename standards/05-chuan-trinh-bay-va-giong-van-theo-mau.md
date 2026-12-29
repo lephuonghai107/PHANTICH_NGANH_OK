@@ -107,3 +107,21 @@ lục, phụ lục và khuyến cáo. Logo nền trong suốt, không hộp tr�
 trên nền màu, không vẽ lại, không đổi tỷ lệ, không đặt logo đen trực tiếp
 lên nền tối. Logo xuất hiện ở bìa, trang ngăn chương và đầu trang nội dung
 thay cho chữ ASEANSC RESEARCH thuần văn bản.
+
+## 7. Header chuẩn mẫu (bắt buộc)
+
+Header trang nội dung, mục lục, phụ lục và khuyến cáo theo đúng mẫu Triển
+vọng bán lẻ Việt Nam 2027:
+
+- Vạch vàng mỏng chạy ngang trên cùng, từ lề trái đến lề phải của trang.
+- Ngay dưới vạch, bên trái là breadcrumb nhỏ in hoa màu xanh đậm dạng
+  "1 · TÊN CHƯƠNG", bên phải là logo ASEAN SECURITIES nhỏ màu đen/xanh đậm
+  căn đúng lề phải, hai bên cùng một hàng và cùng baseline thị giác.
+- Logo header nhỏ gọn, chiều cao tương đương dòng breadcrumb, không to hơn
+  tiêu đề, không icon trong vùng header.
+- Dưới header là tiêu đề kết luận lớn màu đen, phụ đề nhỏ màu xám xanh ngay
+  dưới tiêu đề, rồi mới đến hai cột phân tích và hai đồ thị.
+- Chân trang: nguồn và ghi chú dự phóng bên trái, số trang dạng "06/51" bên
+  phải, không lặp logo ở chân trang.
+- Bìa và trang ngăn chương nền xanh đậm dùng logo trắng; header trang nền
+  trắng dùng logo đen/xanh đậm, nền trong suốt, hài hòa background.

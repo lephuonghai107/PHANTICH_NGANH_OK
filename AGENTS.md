@@ -72,3 +72,5 @@ Khi chủ sở hữu yêu cầu chia orchestra company thành 5 agents tự ph�
 Phần phân tích bắt buộc trình bày thành đoạn văn phân tích chuyên sâu, có cơ sở, không sáo rỗng, insights lồng ghép tự nhiên trong nội dung và không ghi từ "insights" vào sản phẩm, áp dụng cho tất cả các slide từ trang bìa đến trang khuyến cáo, theo mục 5 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`.
 
 Mọi báo cáo bắt buộc dùng logo ASEANSC chính thức trong `assets/`, hài hòa với nền: bản trắng trên nền xanh đậm, bản đen/xanh đậm trên nền trắng, nền trong suốt, theo mục 6 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`.
+
+Header mọi slide bắt buộc theo chuẩn mẫu mục 7 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: vạch vàng mỏng trên cùng, breadcrumb nhỏ in hoa xanh đậm bên trái, logo ASEAN SECURITIES nhỏ bên phải cùng hàng, tiêu đề kết luận lớn và phụ đề dưới header, chân trang nguồn trái và số trang x/tổng phải.
