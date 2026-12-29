@@ -113,14 +113,15 @@ thay cho chữ ASEANSC RESEARCH thuần văn bản.
 Header trang nội dung, mục lục, phụ lục và khuyến cáo theo đúng mẫu Triển
 vọng bán lẻ Việt Nam 2027:
 
-- Vạch vàng mỏng chạy ngang trên cùng, từ lề trái đến lề phải của trang.
-- Ngay dưới vạch, bên trái là breadcrumb nhỏ in hoa màu xanh đậm dạng
-  "1 · TÊN CHƯƠNG", bên phải là logo ASEAN SECURITIES nhỏ màu đen/xanh đậm
-  căn đúng lề phải, hai bên cùng một hàng và cùng baseline thị giác.
+- Logo và title chính nằm phía trên vạch vàng. Hàng trên cùng: breadcrumb nhỏ
+  in hoa màu xanh đậm dạng "1 · TÊN CHƯƠNG" bên trái, logo ASEAN SECURITIES
+  nhỏ màu đen/xanh đậm căn đúng lề phải, hai bên cùng một hàng và cùng
+  baseline thị giác; dưới hàng đó là tiêu đề kết luận lớn và phụ đề.
+- Vạch vàng mỏng chạy ngang từ lề trái đến lề phải nằm dưới logo, title chính
+  và phụ đề, ngăn cách phần header với phần phân tích phía dưới.
 - Logo header nhỏ gọn, chiều cao tương đương dòng breadcrumb, không to hơn
   tiêu đề, không icon trong vùng header.
-- Dưới header là tiêu đề kết luận lớn màu đen, phụ đề nhỏ màu xám xanh ngay
-  dưới tiêu đề, rồi mới đến hai cột phân tích và hai đồ thị.
+- Dưới vạch vàng là hai cột phân tích và hai đồ thị.
 - Chân trang: nguồn và ghi chú dự phóng bên trái, số trang dạng "06/51" bên
   phải, không lặp logo ở chân trang.
 - Bìa và trang ngăn chương nền xanh đậm dùng logo trắng; header trang nền
