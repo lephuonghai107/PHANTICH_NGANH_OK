@@ -40,3 +40,6 @@ Không bàn giao khi còn dòng áp dụng được mà trống hoặc chưa đ�
 - [ ] Số liệu báo cáo/slide/tóm tắt khớp model và khớp nhau.
 - [ ] Nhật ký thay đổi so với bản trước, ghi chú kiểm toán, điểm chưa xác nhận nêu rõ.
 - [ ] Bộ bàn giao đầy đủ: PDF/DOCX, PPTX/slide PDF, tóm tắt, model, contact sheet, zip.
+
+- [ ] Đối chiếu từng trang với chuẩn mẫu `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: bìa ảnh, mục lục chương, trang ngăn La Mã, chữ dày hai cột, hai đồ thị, chân trang x/tổng; trang khác mẫu là trang yếu.
+- [ ] Quét wording khẩu ngữ/ẩn dụ theo danh sách cấm trong chuẩn 05, kết quả bằng 0; giọng văn CTCK: chúng tôi kỳ vọng/dự báo/ưa thích, svck, hỗ trợ bởi/tuy nhiên/ngược lại.

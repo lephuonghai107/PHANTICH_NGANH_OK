@@ -35,7 +35,7 @@ code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nh
    công bố thông tin, thống kê ngành, mô hình nhà) — không lấp bằng suy
    đoán, không viết luận điểm ngành từ trí nhớ khi intake ra 0 báo cáo.
 4. Dựng báo cáo theo `skills/investment_research_report_revision/SKILL.md`,
-   quy chuẩn trong `standards/` và flow trong `standards/04-flow-bao-cao.md`
+   quy chuẩn trong `standards/` (bắt buộc `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: giống mẫu Giấy/Bán lẻ là mạnh, khác mẫu là yếu; wording giọng phân tích CTCK, cấm ẩn dụ khẩu ngữ) và flow trong `standards/04-flow-bao-cao.md`
    (intake là bước 0 của flow). Viết theo giọng đã học nhưng bằng số liệu
    của mình: kết luận có số ở đầu, chuỗi hiện tượng → nguyên nhân → số liệu
    → hệ quả → ngưỡng theo dõi, YoY kèm mọi dự phóng, rủi ro ở phần riêng
