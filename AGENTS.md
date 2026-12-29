@@ -68,3 +68,5 @@ code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nh
 ## Orchestra company 5 agents
 
 Khi chủ sở hữu yêu cầu chia orchestra company thành 5 agents tự phản biện và bàn giao các phương án để chốt, dùng nguyên văn prompt và cách vận hành trong `templates/prompt-orchestra-5-agents.md`: 5 vai phản biện, phản biện chéo qua coordinator, bàn giao các phương án hoàn chỉnh và thuyết phục, không note lý do, không thuyết minh, không giải trình, không ghi chú gì hết.
+
+Phần phân tích bắt buộc trình bày thành đoạn văn phân tích chuyên sâu, có cơ sở, không sáo rỗng, insights lồng ghép tự nhiên trong nội dung và không ghi từ "insights" vào sản phẩm, áp dụng cho tất cả các slide từ trang bìa đến trang khuyến cáo, theo mục 5 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`.

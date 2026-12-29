@@ -73,3 +73,27 @@ bất lợi", "tiêu tốn vốn".
   nhãn đồ thị không bị cắt.
 - Không ghi đè bản chính khi chưa được chốt; xuất bản mới với hậu tố phiên
   bản và chờ chấm điểm.
+
+## 5. Đoạn văn phân tích chuyên sâu (bắt buộc)
+
+Phần phân tích trình bày thành đoạn văn phân tích chuyên sâu, có cơ sở, không
+sáo rỗng và có insights lồng ghép tự nhiên trong nội dung. Không ghi từ
+"insights" hay bất kỳ nhãn tương tự vào sản phẩm; insight phải nằm trong câu
+văn, thể hiện qua cơ chế nhân quả và hệ quả đầu tư mà người đọc tự rút ra.
+
+Áp dụng cho tất cả các slide, từ trang bìa đến trang khuyến cáo cuối cùng:
+
+- Trang bìa: luận điểm là đoạn phân tích ngắn có số 2027F và cơ chế, không
+  phải khẩu hiệu.
+- Trang nội dung: mỗi đoạn đi đủ chuỗi hiện tượng → nguyên nhân → số liệu có
+  mốc so sánh → cơ chế tác động lên lợi nhuận, vốn hoặc định giá → hệ quả đầu
+  tư → ngưỡng theo dõi. Câu không có số, không có cơ chế hoặc không có hệ
+  quả là câu sáo rỗng, phải viết lại hoặc bỏ.
+- Trang từng doanh nghiệp: luận điểm nêu động lực lợi nhuận định lượng, so
+  sánh với mặt bằng ngành, biến số rủi ro chính và ngưỡng hạ khuyến nghị.
+- Phụ lục và khuyến cáo: vẫn viết thành đoạn văn phân tích có cơ sở, nêu rõ
+  phương pháp, giả định, giới hạn dữ liệu và hệ quả của giới hạn đó, không
+  liệt kê máy móc.
+- Báo cáo năm nào tập trung vào năm đó: số năm trước chỉ là nền hỗ trợ trong
+  thân bài, không đưa vào KPI trang bìa; một luận điểm trung tâm duy nhất
+  xuyên suốt bìa, mục lục, tóm tắt và trang ngăn chương.

@@ -44,3 +44,5 @@ Copy this file into the working folder for the version being delivered. Fill eve
 
 - [ ] Đối chiếu từng trang với chuẩn mẫu `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: bìa ảnh, mục lục chương, trang ngăn La Mã, chữ dày hai cột, hai đồ thị, chân trang x/tổng; trang khác mẫu là trang yếu.
 - [ ] Quét wording khẩu ngữ/ẩn dụ theo danh sách cấm trong chuẩn 05, kết quả bằng 0; giọng văn CTCK: chúng tôi kỳ vọng/dự báo/ưa thích, svck, hỗ trợ bởi/tuy nhiên/ngược lại.
+
+- [ ] Mọi slide từ bìa đến khuyến cáo đều là đoạn văn phân tích chuyên sâu có cơ sở, không sáo rỗng, insights lồng ghép tự nhiên, không ghi từ "insights" vào sản phẩm (chuẩn 05 mục 5).
