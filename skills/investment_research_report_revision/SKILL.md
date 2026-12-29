@@ -1,5 +1,37 @@
 # Investment Research Report Revision
 
+## Take in sector evidence and voice before writing
+
+- For a sector assignment, run the intake first and read its output before
+  building the Sector Profile or writing any slide:
+  `python scripts/nganh_intake.py --sector <sector-id-or-name>` from the
+  repository root (see `AGENTS.md` and `intelligence/README.md`). The intake
+  clones or pulls
+  [vn-equity-report-intelligence](https://github.com/lephuonghai107/vn-equity-report-intelligence),
+  crawls published sector reports for that sector, extracts their data,
+  learns the analytical voice, and writes
+  `.cache/intake/<sector>/SECTOR_BRIEF.md`, a sector `VOICE_PROFILE.md`, and
+  `intake_manifest.json` recording which intelligence commit and sources the
+  brief came from.
+
+- Treat the brief as internal working material, not as the house view. Its
+  driver and risk signals, extracted forecast lines and recorded broker
+  ratings are reference points to reconcile against primary sources (financial
+  statements, disclosures, sector statistics, the house model) and to explain
+  where the house forecast differs. Never copy source wording, never adopt a
+  source recommendation or target price as the house conclusion, and never
+  name a source brokerage in the published report.
+
+- Apply the learned voice as abstract rules (sentence length, number density,
+  causal connectors, structure order, sentence frames) together with the
+  house wording standard in `standards/01-quy-chuan-hanh-van.md`; the house
+  standard wins any conflict. Fill every data gap the brief lists from a
+  primary source, or state plainly that it is unverified. If the intake
+  returns no sector report, widen the sources or use the intelligence
+  discovery bundle as `intelligence/README.md` describes instead of writing
+  the sector thesis from memory, and rerun the intake each quarter or when
+  sector results and events move.
+
 ## Start from the source and the standing rules
 
 - Read the latest checked version, the source documents the user supplied for the sector or company, and the standing report preferences in memory before rewriting any slide. Treat the memory rules as current and let them override the defaults in this skill.

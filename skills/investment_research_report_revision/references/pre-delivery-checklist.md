@@ -4,6 +4,8 @@ Copy this file into the working folder for the version being delivered. Fill eve
 
 | Check | Result | Slides or pages checked | Evidence or fix |
 | --- | --- | --- | --- |
+| Sector intake was run for this sector, its brief and voice profile were read, and the manifest is fresh against the latest sector results and events |  |  |  |
+| Key figures were reconciled to primary sources, source recommendations and forecasts were not adopted as the house view, and brief data gaps were filled or stated as unverified |  |  |  |
 | Base version, locked parts, and approved demo scope match the request |  |  |  |
 | Every changed slide was opened from the exported file being sent |  |  |  |
 | The requested change is visibly different from the previous version |  |  |  |

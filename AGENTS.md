@@ -1,0 +1,66 @@
+# AGENTS.md — quy tắc làm việc với repo này
+
+Repo này là **chuẩn đầu ra** của báo cáo phân tích ngành: skill, quy chuẩn
+hành văn/thiết kế/biểu đồ, flow báo cáo và mẫu trang. **Đầu vào** (báo cáo
+ngành của các công ty chứng khoán, dữ liệu trích xuất, giọng văn phân tích)
+lấy từ repo
+[lephuonghai107/vn-equity-report-intelligence](https://github.com/lephuonghai107/vn-equity-report-intelligence)
+qua lớp tích hợp trong `intelligence/` và `scripts/nganh_intake.py`.
+Hai repo bổ trợ nhau: intelligence lo tải/trích xuất/học giọng, repo này lo
+luận điểm, trình bày và cổng phát hành. Không trộn lẫn vai trò, không chép
+code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nhất.
+
+## Khi được giao phân tích một ngành
+
+1. **Intake trước, viết sau.** Chạy intake của ngành đó và đọc đầu ra của nó
+   trước khi dựng Sector Profile hay viết bất kỳ trang nào:
+
+   ```bash
+   python scripts/nganh_intake.py --sector <id-ngành-hoặc-tên-ngành>
+   # ví dụ: --sector ngan-hang | --sector "bán lẻ" | --sector dien-tien-ich
+   python scripts/nganh_intake.py --list-sectors
+   ```
+
+   Script tự clone/pull repo intelligence vào `.cache/`, crawl báo cáo ngành
+   (mặc định Vietstock + CafeF, mở rộng bằng `--sources`), trích xuất dữ
+   liệu, học giọng văn và sinh `.cache/intake/<sector>/SECTOR_BRIEF.md` cùng
+   `intake_manifest.json`. Chi tiết, hợp đồng đầu ra và cách xử lý khi không
+   có báo cáo: `intelligence/README.md`.
+2. Đọc `SECTOR_BRIEF.md`, hồ sơ giọng văn ngành
+   (`.cache/intake/<sector>/knowledge/<sector>/VOICE_PROFILE.md`) và
+   `VOICE_PROFILE_TONG.md` của repo intelligence. Brief cho biết báo cáo
+   nguồn đã có, tín hiệu động lực/rủi ro, dòng dự phóng tham chiếu và thiếu
+   dữ kiện.
+3. Thiếu dữ kiện trong brief phải bổ sung từ nguồn gốc (báo cáo tài chính,
+   công bố thông tin, thống kê ngành, mô hình nhà) — không lấp bằng suy
+   đoán, không viết luận điểm ngành từ trí nhớ khi intake ra 0 báo cáo.
+4. Dựng báo cáo theo `skills/investment_research_report_revision/SKILL.md`,
+   quy chuẩn trong `standards/` và flow trong `standards/04-flow-bao-cao.md`
+   (intake là bước 0 của flow). Viết theo giọng đã học nhưng bằng số liệu
+   của mình: kết luận có số ở đầu, chuỗi hiện tượng → nguyên nhân → số liệu
+   → hệ quả → ngưỡng theo dõi, YoY kèm mọi dự phóng, rủi ro ở phần riêng
+   với ngưỡng kích hoạt cụ thể.
+5. Chạy lại intake mỗi quý, khi có kết quả kinh doanh/sự kiện ngành mới,
+   hoặc khi brief đã cũ so với ngày báo cáo nguồn mới nhất trong manifest.
+   Cache của repo intelligence giúp lần chạy sau chỉ tải báo cáo mới.
+
+## Ranh giới không được vượt
+
+- Không sao chép nguyên văn đoạn văn, tiêu đề hay cấu trúc độc quyền của báo
+  cáo nguồn. Học cách viết, viết lại bằng số liệu của mình.
+- Không lấy khuyến nghị/giá mục tiêu của nguồn làm quan điểm nhà. Khuyến
+  nghị ghi nhận trong brief chỉ để đối soát và giải thích độ lệch của định
+  giá nhà.
+- Không nêu tên công ty chứng khoán nguồn trên slide/báo cáo xuất bản.
+  Truy vết nguồn trong brief/manifest chỉ để dùng nội bộ.
+- Không commit PDF/DOCX báo cáo của bên thứ ba, text toàn văn, brief intake
+  hay `.cache/` vào git (đã có trong `.gitignore`).
+- Không bịa số. Trường trích xuất trống nghĩa là chưa đọc được: ghi rõ thiếu
+  dữ kiện, đề xuất cách lấy, không tự điền.
+- Phân biệt thực tế / dự phóng / giả định / chưa kiểm chứng trong mọi đầu ra.
+- Chỉ tải tài liệu công khai với delay hợp lý qua cơ chế của repo
+  intelligence; không vượt CAPTCHA, đăng nhập, paywall hay cơ chế chống truy
+  cập. Nguồn lỗi/giới hạn tốc độ thì dừng nguồn đó, dùng nguồn còn lại và
+  ghi rõ giới hạn trong bàn giao.
+- Sửa cơ chế crawl/trích xuất/học giọng thì sửa ở repo intelligence, không
+  sửa bản clone trong `.cache/` của repo này.

@@ -1,6 +1,6 @@
 name: "investment_research_report_revision"
 title: "Investment Research Report Revision"
-description: "Revise a Vietnamese equity or sector research report, slide deck, valuation model, or standalone diagram through a source-based audit for duplication, evidence gates, chart clarity, wording and layout before delivering a new version."
+description: "Revise a Vietnamese equity or sector research report, slide deck, valuation model, or standalone diagram through a source-based audit for duplication, evidence gates, chart clarity, wording and layout before delivering a new version. For sector work, first run the vn-equity-report-intelligence intake (scripts/nganh_intake.py) to crawl sector reports, extract data and learn the analytical voice into a sector brief."
 category: "Finance"
 include_in_prompt: true
 skill_improvement:

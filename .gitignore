@@ -1,0 +1,7 @@
+# Cache tích hợp vn-equity-report-intelligence: bản clone, venv, PDF/text
+# báo cáo của bên thứ ba và brief intake nội bộ — không commit.
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/

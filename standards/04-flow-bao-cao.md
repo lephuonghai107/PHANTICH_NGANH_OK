@@ -18,10 +18,19 @@ nội dung, số liệu và nhận định luôn là của báo cáo đang dựn
 
 ## Flow dựng báo cáo
 
+0. **Intake ngành từ vn-equity-report-intelligence:** chạy
+   `python scripts/nganh_intake.py --sector <ngành>` để crawl báo cáo ngành,
+   trích xuất dữ liệu, học giọng văn và sinh `SECTOR_BRIEF.md` (chi tiết ở
+   `intelligence/README.md`). Đọc brief, hồ sơ giọng văn ngành và manifest
+   trước mọi bước sau; thiếu dữ kiện trong brief bổ sung từ nguồn gốc, không
+   viết luận điểm ngành từ trí nhớ khi intake chưa có báo cáo nào.
 1. **Kiểm toán trước khi sửa:** xác định phiên bản kế thừa, phần đã khóa, số phiên bản mới;
    giữ bản cũ nguyên vẹn để quay lại.
 2. **Sector Profile trước:** hồ sơ ngành/doanh nghiệp (quy mô, chuỗi giá trị, động lực,
-   rủi ro, chỉ số theo dõi) trước khi viết từng trang.
+   rủi ro, chỉ số theo dõi) trước khi viết từng trang, dựng từ sector brief
+   đã đối soát với nguồn gốc theo mẫu `templates/mau-sector-brief.md`;
+   khuyến nghị/dự phóng của báo cáo nguồn chỉ là tham chiếu đối soát, giọng
+   văn học theo hồ sơ giọng ngành nhưng viết bằng số liệu của mình.
 3. **Slide Plan / Visual Design Plan:** mỗi slide trả lời tám câu hỏi — thông điệp,
    bằng chứng, loại trang, biểu đồ/bảng, số liệu trang chủ, cơ chế, hệ quả đầu tư, rủi ro.
 4. **Phân loại trang theo cấu trúc dữ liệu** (13 loại trang A–M tham chiếu):

@@ -5,6 +5,10 @@ Không bàn giao khi còn dòng áp dụng được mà trống hoặc chưa đ�
 
 ## Nội dung
 
+- [ ] Intake ngành đã chạy (`scripts/nganh_intake.py --sector <ngành>`), sector brief
+      và hồ sơ giọng văn đã đọc, manifest còn đủ mới so với sự kiện ngành gần nhất.
+- [ ] Số trọng yếu đối soát với nguồn gốc; khuyến nghị/dự phóng của báo cáo nguồn
+      không thành quan điểm nhà; thiếu dữ kiện trong brief đã bổ sung hoặc ghi rõ.
 - [ ] Đúng phiên bản kế thừa, bản cũ giữ nguyên để đối chiếu.
 - [ ] Kết luận trước; quan điểm, giá trị, dư địa, điều kiện giữ quan điểm rõ ở trang đầu.
 - [ ] Phân biệt dữ liệu thực tế / giả định / dự báo trong chữ và hình.
