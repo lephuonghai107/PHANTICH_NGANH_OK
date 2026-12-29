@@ -97,3 +97,13 @@ văn, thể hiện qua cơ chế nhân quả và hệ quả đầu tư mà ngư�
 - Báo cáo năm nào tập trung vào năm đó: số năm trước chỉ là nền hỗ trợ trong
   thân bài, không đưa vào KPI trang bìa; một luận điểm trung tâm duy nhất
   xuyên suốt bìa, mục lục, tóm tắt và trang ngăn chương.
+
+## 6. Logo ASEANSC (bắt buộc)
+
+Dùng đúng logo ASEANSC chính thức trong `assets/` của repo này, trình bày
+thật hài hòa với background: bản trắng trên nền xanh đậm của bìa và trang
+ngăn chương, bản đen hoặc xanh đậm trên nền trắng của trang nội dung, mục
+lục, phụ lục và khuyến cáo. Logo nền trong suốt, không hộp trắng quanh logo
+trên nền màu, không vẽ lại, không đổi tỷ lệ, không đặt logo đen trực tiếp
+lên nền tối. Logo xuất hiện ở bìa, trang ngăn chương và đầu trang nội dung
+thay cho chữ ASEANSC RESEARCH thuần văn bản.
