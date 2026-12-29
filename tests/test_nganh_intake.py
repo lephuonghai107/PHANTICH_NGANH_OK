@@ -107,6 +107,9 @@ def test_collect_detail_only_filters_sector_and_status(tmp_path):
          "url": "https://example.invalid/da-tai", "report_date": "2026-12-01"},
         {"status": "detail_only", "sector": "dien-tien-ich", "title": "Ngành khác",
          "url": "https://example.invalid/dien", "report_date": ""},
+        {"status": "detail_only", "sector": "ngan-hang", "title": "EN",
+         "url": "https://example.invalid/Trang-thong-tin/hoi-thao-nganh-ngan-hang",
+         "report_date": ""},
     ]
     (env / "metadata.json").write_text(
         json.dumps(rows, ensure_ascii=False), encoding="utf-8")

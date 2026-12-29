@@ -233,6 +233,16 @@ def collect_detail_only(intel_dir: Path, sources: List[str], sector_id: str,
             if (row.get("status") != "detail_only" or row.get("sector") != sector_id
                     or not url or url in seen):
                 continue
+            # Lọc trang tin tức/trang điều hướng khớp từ khóa ngành nhưng không
+            # phải báo cáo (ví dụ trang tin Vietcombank tiêu đề "EN"/"VI" khớp
+            # "ngành ngân hàng" trong URL): tiêu đề quá ngắn và URL không chứa
+            # dấu hiệu trang báo cáo thì bỏ, tránh ăn ngân sách bundle.
+            title_norm = normalize(str(row.get("title") or ""))
+            url_norm = normalize(url)
+            report_like = any(k in url_norm for k in
+                              ("bao cao", "report", "research", "phan tich"))
+            if len(title_norm) < 15 and not report_like:
+                continue
             seen.add(url)
             title = str(row.get("title") or "Báo cáo ngành")
             date = str(row.get("report_date") or "").strip()
