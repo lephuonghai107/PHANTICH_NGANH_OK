@@ -19,6 +19,7 @@ Ví dụ:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -467,6 +468,57 @@ def render_sector_brief(sector: Dict[str, object], records: List[Dict[str, objec
     return "\n".join(lines)
 
 
+
+def count_existing_sector_reports(intel_dir: Path, knowledge_out: Path,
+                                  sector_id: str, sources) -> int:
+    """Đếm báo cáo ngành đã có trong kho, khử trùng nội dung.
+
+    Gồm PDF hợp lệ trong data/reports/<nguồn>/industry/<ngành>/ và
+    bundle/industry/<ngành>/, cộng record đã trích xuất. Dữ liệu đã có
+    thì sử dụng lại, không crawl/tải mới (chốt 30/12/2026).
+    """
+    seen = set()
+    folders = [intel_dir / "data" / "reports" / src / "industry" / sector_id
+               for src in sources]
+    folders.append(intel_dir / "data" / "reports" / "bundle" / "industry"
+                   / sector_id)
+    file_names = set()
+    for folder in folders:
+        if not folder.exists():
+            continue
+        for path in sorted(folder.glob("*.pdf")):
+            try:
+                data = path.read_bytes()
+            except OSError:
+                continue
+            if len(data) > 0 and data[:5] == b"%PDF-":
+                seen.add(hashlib.sha256(data).hexdigest())
+                file_names.add(path.name)
+    for reports_dir in (knowledge_out / sector_id / "reports",
+                        intel_dir / "knowledge" / sector_id / "reports"):
+        if not reports_dir.exists():
+            continue
+        for path in sorted(reports_dir.glob("*.json")):
+            try:
+                record = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                continue
+            if not isinstance(record, dict):
+                continue
+            sha = str(record.get("source_sha256") or "")
+            if sha and sha in seen:
+                continue
+            local_file = str(record.get("local_file") or "")
+            if local_file and Path(local_file).name in file_names:
+                continue
+            identity = sha or "|".join(
+                str(record.get(k) or "")
+                for k in ("report_date", "title", "report_url"))
+            if identity.strip("|"):
+                seen.add(f"record:{identity}")
+    return len(seen)
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         description="Intake ngành từ vn-equity-report-intelligence: crawl báo cáo ngành, "
@@ -482,6 +534,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--dry-run", action="store_true",
                         help="Chỉ liệt kê ứng viên crawl, không tải; vẫn sinh brief từ kho đã có")
     parser.add_argument("--skip-crawl", action="store_true", help="Không crawl, dùng kho báo cáo đã tải")
+    parser.add_argument("--refresh", action="store_true",
+                        help="Quét lại nguồn tìm báo cáo ngành mới hơn; mặc định dùng lại kho đã có khi đã đủ --max-reports")
     parser.add_argument("--skip-extract", action="store_true", help="Không trích xuất lại, dùng JSON đã có")
     parser.add_argument("--skip-voice", action="store_true", help="Không học lại giọng văn")
     parser.add_argument("--intel-dir", default="",
@@ -535,7 +589,17 @@ def main(argv: Optional[List[str]] = None) -> int:
         return 2
 
     sources = [s.strip() for s in args.sources.split(",") if s.strip()]
-    if not args.skip_crawl and python:
+    existing_reports = count_existing_sector_reports(
+        intel_dir, knowledge_out, sid, sources)
+    reuse_only = (not args.skip_crawl and not args.dry_run
+                  and not args.refresh and args.max_reports > 0
+                  and existing_reports >= args.max_reports)
+    if reuse_only:
+        print(f"[DÙNG LẠI] Ngành {sid} đã có {existing_reports} báo cáo "
+              f"trong kho (mục tiêu {args.max_reports}), bỏ qua crawl/tải "
+              "mới. Thêm --refresh nếu muốn kiểm tra báo cáo mới hơn.")
+        steps["crawl"] = "reused_existing"
+    if not args.skip_crawl and not reuse_only and python:
         crawl_results = {}
         for source in sources:
             cmd = [python, "-m", "report_intel.cli", "crawl", "--source", source,
@@ -614,7 +678,9 @@ def main(argv: Optional[List[str]] = None) -> int:
         "intelligence_repo": INTEL_REPO_URL,
         "intelligence_dir": str(intel_dir),
         "intelligence_commit": intel_commit(intel_dir),
-        "sources_attempted": [] if args.skip_crawl else sources,
+        "sources_attempted": [] if (args.skip_crawl or reuse_only) else sources,
+        "existing_reports_reused": existing_reports,
+        "refresh": bool(args.refresh),
         "dry_run": bool(args.dry_run),
         "steps_return_codes": steps,
         "reports_extracted": len(records),

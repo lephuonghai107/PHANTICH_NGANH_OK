@@ -21,11 +21,15 @@ code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nh
    python scripts/nganh_intake.py --list-sectors
    ```
 
-   Script tự clone/pull repo intelligence vào `.cache/`, crawl báo cáo ngành
-   (mặc định Vietstock + CafeF, mở rộng bằng `--sources`), trích xuất dữ
-   liệu, học giọng văn và sinh `.cache/intake/<sector>/SECTOR_BRIEF.md` cùng
-   `intake_manifest.json`. Chi tiết, hợp đồng đầu ra và cách xử lý khi không
-   có báo cáo: `intelligence/README.md`.
+   Script tự clone/pull repo intelligence vào `.cache/`, kiểm kê kho báo
+   cáo ngành đã có trước: **dữ liệu đã có thì sử dụng lại, không tải mới
+   (chốt 30/12/2026)** — đủ `--max-reports` thì bỏ qua crawl, thiếu mới
+   crawl bổ sung (mặc định Vietstock + CafeF, mở rộng bằng `--sources`;
+   `--refresh` mới quét lại tìm báo cáo mới hơn và báo cáo đã biết vẫn
+   không tải lại), trích xuất dữ liệu, học giọng văn và sinh
+   `.cache/intake/<sector>/SECTOR_BRIEF.md` cùng `intake_manifest.json`.
+   Chi tiết, hợp đồng đầu ra và cách xử lý khi không có báo cáo:
+   `intelligence/README.md`.
 2. Đọc `SECTOR_BRIEF.md`, hồ sơ giọng văn ngành
    (`.cache/intake/<sector>/knowledge/<sector>/VOICE_PROFILE.md`) và
    `VOICE_PROFILE_TONG.md` của repo intelligence. Brief cho biết báo cáo
@@ -41,8 +45,9 @@ code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nh
    → hệ quả → ngưỡng theo dõi, YoY kèm mọi dự phóng, rủi ro ở phần riêng
    với ngưỡng kích hoạt cụ thể.
 5. Chạy lại intake mỗi quý, khi có kết quả kinh doanh/sự kiện ngành mới,
-   hoặc khi brief đã cũ so với ngày báo cáo nguồn mới nhất trong manifest.
-   Cache của repo intelligence giúp lần chạy sau chỉ tải báo cáo mới.
+   hoặc khi brief đã cũ so với ngày báo cáo nguồn mới nhất trong manifest,
+   thêm `--refresh` để kiểm tra báo cáo mới hơn. Kho đã có được sử dụng
+   lại toàn bộ; chỉ báo cáo chưa từng có mới tải và trích xuất.
 
 ## Gói tri thức ngân hàng trong repo — bắt buộc khi phân tích ngành ngân hàng
 

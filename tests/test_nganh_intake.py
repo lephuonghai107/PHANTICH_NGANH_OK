@@ -125,3 +125,22 @@ def test_render_sector_brief_empty_warns_not_to_write_from_memory():
     brief = intake.render_sector_brief(sector, [], None, "2026-12-29T11:30:00+07:00")
     assert "Chưa có báo cáo ngành nào" in brief
     assert "Không viết luận điểm ngành từ trí nhớ" in brief
+
+
+def test_count_existing_sector_reports_dedupes_and_counts_records(tmp_path):
+    intel = tmp_path / "intel"
+    folder = intel / "data" / "reports" / "vietstock" / "industry" / "ngan-hang"
+    folder.mkdir(parents=True)
+    (folder / "a.pdf").write_bytes(b"%PDF-1.4 same")
+    (folder / "b.pdf").write_bytes(b"%PDF-1.4 same")
+    (folder / "fake.pdf").write_bytes(b"<html>not pdf</html>")
+    knowledge_out = tmp_path / "out" / "knowledge"
+    reports = knowledge_out / "ngan-hang" / "reports"
+    reports.mkdir(parents=True)
+    (reports / "old.json").write_text(json.dumps({
+        "report_date": "2026-12-01", "title": "Báo cáo cũ",
+        "report_url": "https://example.invalid/old",
+        "local_file": "/may-cu/old.pdf"}), encoding="utf-8")
+    count = intake.count_existing_sector_reports(
+        intel, knowledge_out, "ngan-hang", ["vietstock", "cafef"])
+    assert count == 2
