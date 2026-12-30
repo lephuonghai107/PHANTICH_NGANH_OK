@@ -45,3 +45,17 @@ Không bàn giao khi còn dòng áp dụng được mà trống hoặc chưa đ�
 - [ ] Quét wording khẩu ngữ/ẩn dụ theo danh sách cấm trong chuẩn 05, kết quả bằng 0; giọng văn CTCK: chúng tôi kỳ vọng/dự báo/ưa thích, svck, hỗ trợ bởi/tuy nhiên/ngược lại.
 
 - [ ] Mọi slide từ bìa đến khuyến cáo đều là đoạn văn phân tích chuyên sâu có cơ sở, không sáo rỗng, insights lồng ghép tự nhiên, không ghi từ "insights" vào sản phẩm (chuẩn 05 mục 5).
+
+## Riêng ngành ngân hàng (gói tri thức 30/12/2026)
+
+- [ ] Đã đọc `knowledge/ngan-hang/` theo thứ tự README của gói và chạy intake
+      cập nhật số mới hơn gói; phân tầng độ mới T1–T4 đã áp, số T3/T4 không
+      làm hiện trạng.
+- [ ] Cổng dữ liệu ngân hàng đủ mục (tín dụng/hạn mức, huy động/CASA, lãi
+      suất, NIM, thu ngoài lãi, CIR, NPL/bao phủ/dự phòng, CAR/tăng vốn,
+      cầu nối LNST, định giá P/B–ROE–Ke, chính sách, ngưỡng rủi ro) hoặc mục
+      thiếu đã ghi rõ ngoài báo cáo và hạ mức kết luận.
+- [ ] Mọi số kèm ngày, mẫu ngân hàng, kỳ, định nghĩa (đặc biệt ba khái niệm
+      LDR không trộn); số `[không chắc]` không xuất hiện trong sản phẩm.
+- [ ] Giọng văn đạt hồ sơ đo được: ≥3/4 câu có số, đoạn đủ kết luận–bằng
+      chứng–cơ chế–hệ quả–ngưỡng, không ẩn dụ khẩu ngữ, không tên CTCK nguồn.

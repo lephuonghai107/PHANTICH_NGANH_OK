@@ -23,7 +23,10 @@ nội dung, số liệu và nhận định luôn là của báo cáo đang dựn
    trích xuất dữ liệu, học giọng văn và sinh `SECTOR_BRIEF.md` (chi tiết ở
    `intelligence/README.md`). Đọc brief, hồ sơ giọng văn ngành và manifest
    trước mọi bước sau; thiếu dữ kiện trong brief bổ sung từ nguồn gốc, không
-   viết luận điểm ngành từ trí nhớ khi intake chưa có báo cáo nào.
+   viết luận điểm ngành từ trí nhớ khi intake chưa có báo cáo nào. Riêng
+   ngành ngân hàng: đọc thêm gói `knowledge/ngan-hang/` trong repo (dữ liệu
+   18 báo cáo nạp 30/12/2026, giọng văn, cổng dữ liệu) trước khi viết; gói là
+   nền đối soát, intake/nguồn gốc mới hơn vẫn thắng.
 1. **Kiểm toán trước khi sửa:** xác định phiên bản kế thừa, phần đã khóa, số phiên bản mới;
    giữ bản cũ nguyên vẹn để quay lại.
 2. **Sector Profile trước:** hồ sơ ngành/doanh nghiệp (quy mô, chuỗi giá trị, động lực,

@@ -44,6 +44,20 @@ code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nh
    hoặc khi brief đã cũ so với ngày báo cáo nguồn mới nhất trong manifest.
    Cache của repo intelligence giúp lần chạy sau chỉ tải báo cáo mới.
 
+## Gói tri thức ngân hàng trong repo — bắt buộc khi phân tích ngành ngân hàng
+
+Từ 30/12/2026 repo chứa gói chắt lọc từ 18 báo cáo ngân hàng chủ sở hữu cung
+cấp (7 báo cáo ngành 2023–2027 + 11 báo cáo cập nhật cổ phiếu) tại
+`knowledge/ngan-hang/`: dữ liệu ngành, dữ liệu từng ngân hàng, hồ sơ giọng văn
+chuyên viên phân tích đo được kèm mẫu câu, khung phân tích và cổng dữ liệu.
+Khi được giao phân tích **ngành ngân hàng**, đọc gói này theo thứ tự trong
+`knowledge/ngan-hang/README.md` **trước khi viết**, đồng thời vẫn chạy intake
+để lấy báo cáo mới hơn gói. Gói khắc phục thiếu dữ liệu/giọng văn khi intake
+chưa có báo cáo, nhưng không thay thế số mới: phân tầng độ mới T1–T4 và cổng
+dữ liệu trong `knowledge/ngan-hang/03-khung-phan-tich-va-cong-du-lieu.md` là
+bắt buộc; số `[không chắc]` bị chặn khỏi sản phẩm xuất bản; khuyến nghị/giá
+mục tiêu trong gói chỉ là tham chiếu đối soát tại mốc báo cáo.
+
 ## Ranh giới không được vượt
 
 - Không sao chép nguyên văn đoạn văn, tiêu đề hay cấu trúc độc quyền của báo
@@ -54,7 +68,9 @@ code crawler sang đây (nó sẽ cũ); luôn chạy bản intelligence mới nh
 - Không nêu tên công ty chứng khoán nguồn trên slide/báo cáo xuất bản.
   Truy vết nguồn trong brief/manifest chỉ để dùng nội bộ.
 - Không commit PDF/DOCX báo cáo của bên thứ ba, text toàn văn, brief intake
-  hay `.cache/` vào git (đã có trong `.gitignore`).
+  hay `.cache/` vào git (đã có trong `.gitignore`). Ngoại lệ duy nhất: gói
+  chắt lọc `knowledge/ngan-hang/` chủ sở hữu duyệt nạp 30/12/2026 (số liệu,
+  luận điểm, mẫu câu viết lại; không text toàn văn, không PDF nguồn).
 - Không bịa số. Trường trích xuất trống nghĩa là chưa đọc được: ghi rõ thiếu
   dữ kiện, đề xuất cách lấy, không tự điền.
 - Phân biệt thực tế / dự phóng / giả định / chưa kiểm chứng trong mọi đầu ra.

@@ -52,3 +52,13 @@
 - Phân vai rõ từng phần, không trùng lặp ý/số liệu giữa các phần.
 - Tóm tắt điều hành dựng từ toàn bộ báo cáo, không dựng từ tiêu đề mục;
   ưu tiên số liệu dự phóng/quyết định hơn lặp lại lịch sử.
+
+## Giọng văn ngành ngân hàng — hồ sơ đo được và mẫu câu
+
+Khi viết báo cáo ngành ngân hàng, áp hồ sơ giọng văn trong
+`knowledge/ngan-hang/02-giong-van-chuyen-vien-phan-tich.md`: câu 25–38 từ,
+tối thiểu 3/4 số câu có số liệu, đoạn 4–6 câu theo chuỗi kết luận có số →
+bằng chứng → cơ chế → hệ quả lên lợi nhuận/định giá → ngưỡng theo dõi, chủ
+ngữ "chúng tôi kỳ vọng/dự báo/ưa thích", svck/QoQ/YTD/điểm cơ bản đúng chỗ,
+liệt kê (i)(ii)(iii). Mẫu câu trong gói là khung viết lại bằng số liệu của
+mình, không sao chép nguyên văn báo cáo nguồn.

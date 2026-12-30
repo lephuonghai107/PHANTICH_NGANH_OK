@@ -23,6 +23,7 @@ dựng báo cáo theo chuẩn của repo này.
 | `standards/` | Quy chuẩn hành văn, thiết kế, biểu đồ và flow báo cáo |
 | `templates/` | Mẫu cấu trúc trang/slide, checklist, bảng đối chiếu flow–giao diện, mẫu đối soát sector brief |
 | `tests/` | Kiểm thử offline cho script intake |
+| `knowledge/ngan-hang/` | Gói tri thức ngân hàng nạp 30/12/2026 từ 18 báo cáo chủ sở hữu cung cấp: dữ liệu ngành/từng mã, giọng văn chuyên viên + mẫu câu, khung phân tích và cổng dữ liệu bắt buộc |
 
 ## Nguyên tắc gốc
 
@@ -37,7 +38,9 @@ dựng báo cáo theo chuẩn của repo này.
 
 ## Cách dùng
 
-1. **Intake ngành trước:** `python scripts/nganh_intake.py --sector <ngành>`
+1. **Ngành ngân hàng:** đọc gói `knowledge/ngan-hang/README.md` trước (dữ
+   liệu, giọng văn, cổng dữ liệu), rồi chạy intake để cập nhật số mới hơn gói.
+   **Intake ngành trước:** `python scripts/nganh_intake.py --sector <ngành>`
    (ví dụ `ngan-hang`, `"bán lẻ"`, `dien-tien-ich`; `--list-sectors` để xem
    đủ 20 ngành). Đọc `.cache/intake/<sector>/SECTOR_BRIEF.md` và hồ sơ giọng
    văn ngành sinh ra. Chi tiết: `intelligence/README.md`.
@@ -46,8 +49,10 @@ dựng báo cáo theo chuẩn của repo này.
 4. Dùng mẫu trong `templates/` để dựng trang/slide và đối chiếu tuân thủ.
 5. Chạy checklist trước bàn giao trên chính file xuất, không chỉ trên file nguồn.
 
-> Repo này chứa skill, quy chuẩn, mẫu thiết kế và lớp tích hợp đầu vào dạng
-> code/text. Báo cáo nguồn tải về, text toàn văn, sector brief và bản clone
-> repo intelligence nằm trong `.cache/` ở máy chạy, không commit. Repo không
-> chứa dữ liệu riêng tư, số liệu định giá nội bộ, báo cáo/model, credential
-> hay logo thương hiệu.
+> Repo này chứa skill, quy chuẩn, mẫu thiết kế, lớp tích hợp đầu vào dạng
+> code/text và gói chắt lọc `knowledge/ngan-hang/` (chủ sở hữu duyệt nạp
+> 30/12/2026; số liệu tham chiếu kèm ngày/mẫu, không text toàn văn). Báo cáo
+> nguồn tải về, text toàn văn, sector brief và bản clone repo intelligence
+> nằm trong `.cache/` ở máy chạy, không commit. Repo không chứa dữ liệu
+> riêng tư, số liệu định giá nội bộ đã khóa, model, credential hay logo
+> thương hiệu của bên thứ ba.
