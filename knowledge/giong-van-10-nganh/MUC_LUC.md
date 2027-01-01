@@ -83,8 +83,6 @@ ngang thép vì mọi dự phóng neo theo kịch bản giá dầu.
 
 ## Trạng thái lưu trữ
 
-Mười hồ sơ hiện nằm trong `workspace/your_files/` và `knowledge/<ngành>/` của
-repo đầu vào local, chưa có trong hai repo chuẩn PHANTICH_COPHIEU_OK và
-PHANTICH_NGANH_OK. Đưa mục lục này cùng mười hồ sơ vào hai repo, kèm quy tắc nạp
-bắt buộc trước khi viết báo cáo ngành, cần bạn duyệt vì đây là thay đổi công
-khai trên GitHub.
+Mục lục và mười hồ sơ đã được đưa vào hai repo chuẩn PHANTICH_COPHIEU_OK và
+PHANTICH_NGANH_OK tại `knowledge/giong-van-10-nganh/` ngày 01/01/2027, kèm quy
+tắc nạp bắt buộc trước khi viết trong `AGENTS.md` của từng repo.
