@@ -99,3 +99,20 @@ Header mọi slide bắt buộc theo chuẩn mẫu mục 7 của `standards/05-c
 Trang cuối mọi báo cáo bắt buộc dùng mẫu khuyến cáo sử dụng ASEANSC theo mục 8 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: thông tin liên hệ trên nền trắng, logo đen góc trên phải, khối xanh đậm cắt chéo, đoạn khuyến cáo nguyên văn căn justify, "ĐIỀU KHOẢN SỬ DỤNG" góc dưới phải, không số trang.
 
 Ảnh nền bìa và trang nối chương bắt buộc blur dần ở phần text theo mục 9 của `standards/05-chuan-trinh-bay-va-giong-van-theo-mau.md`: gradient mượt hài hòa tổng thể, không viền cứng, text đọc rõ.
+
+## Hồ sơ giọng văn 10 ngành — nạp bắt buộc trước khi viết (chốt 01/01/2027)
+
+Repo chứa mục lục và 10 hồ sơ giọng văn ngành tại `knowledge/giong-van-10-nganh/`
+(mỗi hồ sơ học từ 50 báo cáo ngành, đủ bảy phần: giọng văn, wording, logic,
+trình bày, tư duy, insights lồng ghép không ghi nhãn, dữ liệu trọng yếu):
+ngân hàng, thép, bất động sản, bất động sản khu công nghiệp, công nghệ, cảng
+biển, chứng khoán, bán lẻ, điện, dầu khí. Trước khi viết báo cáo một trong 10
+ngành này, **bắt buộc** đọc `knowledge/giong-van-10-nganh/MUC_LUC.md` để chọn
+đúng hồ sơ, rồi đọc hồ sơ của ngành đó và viết theo giọng, wording, logic,
+trình bày, tư duy của hồ sơ, đồng thời vẫn chạy intake để lấy báo cáo mới hơn;
+chỉ nạp hồ sơ ngành đang viết, không trộn wording và mật độ kết luận chủ động
+giữa các ngành (họ cầm mô hình ngân hàng, thép khác họ biến số bên ngoài tám
+ngành còn lại). Số liệu đồng thuận trong hồ sơ là mốc tham chiếu có ngày của
+báo cáo nguồn, không phải quan điểm nhà; giá mục tiêu, khuyến nghị của nguồn
+không chép thành quan điểm nhà và không nêu tên công ty chứng khoán nguồn trên
+sản phẩm.
